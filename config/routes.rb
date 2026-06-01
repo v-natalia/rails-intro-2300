@@ -11,4 +11,11 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+  # verb url (localhost:3000/), controller#method. -about page
+
+  get "about", to: "pages#about"#, as: :hello
+
+  # get "/", to: "pages#home"
+  root to: "pages#home"
 end
