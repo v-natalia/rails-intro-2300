@@ -1,9 +1,18 @@
 <h2>About</h2>
 
 <p>This is the team</p>
+
+<form action="/about" method="get">
+  <label for="member">Who are you looking for?</label>
+  <input type="text" id="member" name="member" value="<%= params[:member] %>">
+  <input type="submit" value="Search">
+</form>
+
 <ol>
 <% @members.each do |member| %>
   <li><%= member.capitalize %></li>
 <% end %>
 </ol>
-f
+
+
+<%= link_to "Back to Home", root_path  %>
